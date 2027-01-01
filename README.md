@@ -31,13 +31,13 @@ EventEase is an ASP.NET Core Blazor learning project that demonstrates a compone
 ## Tech stack
 
 - **Language:** C#
-- **Framework:** ASP.NET Core Blazor / .NET 9 (original coursework target)
+- **Framework:** ASP.NET Core Blazor / .NET 10 LTS
 - **UI:** Razor components and bundled Bootstrap 5.3.3
 - **Data:** In-memory sample events; no external API or database required
 
 ## Getting started
 
-The existing project targets .NET 9, which is no longer supported. Use the project locally for coursework only; migrate to a supported release such as .NET 10 LTS before any public deployment. See Microsoft's [support policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core).
+Install the .NET 10 SDK and keep it on a supported patch version. See Microsoft's [support policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core).
 
 ```bash
 git clone https://github.com/Lakshita1807/EventEase.git
@@ -66,9 +66,9 @@ EventEase/
 
 ## Security
 
-The application uses ASP.NET Core HTTPS redirection and antiforgery middleware, with HSTS enabled outside development. It has no user authentication, registration or persistent storage. Keep real personal data and credentials out of the sample event list.
+The application uses ASP.NET Core HTTPS redirection and antiforgery middleware, with HSTS enabled outside development. Its responses also include MIME sniffing protection, frame embedding protection, and a strict cross-origin referrer policy. It has no user authentication, registration or persistent storage. Keep real personal data and credentials out of the sample event list.
 
-Before deployment, upgrade to a supported .NET release, validate security headers and host configuration, and review bundled Bootstrap assets. Follow [SECURITY.md](SECURITY.md) to report vulnerabilities privately.
+Before deployment, keep the .NET runtime updated, validate HTTPS and host configuration, and review bundled Bootstrap assets. Follow [SECURITY.md](SECURITY.md) to report vulnerabilities privately.
 
 ## Limitations
 
