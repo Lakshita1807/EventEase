@@ -9,9 +9,11 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Learning%20prototype-blue?style=flat-square)
 
-[Features](#features) • [Getting started](#getting-started) • [Project structure](#project-structure) • [Security](#security)
+[Project documentation](https://lakshita1807.github.io/EventEase/) • [Features](#features) • [Run locally](#getting-started) • [Project structure](#project-structure) • [Security](#security)
 
 </div>
+
+> **Demo status:** GitHub Pages hosts the project documentation, not the runnable Blazor app. Follow the local setup below to try it.
 
 ## Overview
 
